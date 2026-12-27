@@ -1,6 +1,6 @@
 # RDR 2 Volume Boost
 
-**Is Red Dead Redemption 2 too quiet?** This small mod makes the game twice as strong in audio signal (250%), without touching the volume of your other apps.
+**Is Red Dead Redemption 2 too quiet?** This small mod makes the game twice as strong in audio signal (200%), without touching the volume of your other apps.
 
 - Boosts only RDR 2
 - Softens loud peaks to reduce harsh distortion
@@ -25,4 +25,4 @@ Delete `VolumeBoost.asi`.
 Open an [issue](../../issues) and say what happened and which audio device you use.
 
 ## For tinkerers
-To change the strength, edit `GAIN` in `rdr2_volume_boost.cpp` (`2.5f` = 250%). GitHub Actions builds the new file for you.
+To change the strength, edit `GAIN` in `rdr2_volume_boost.cpp` (`2.0f` = 200%). GitHub Actions builds the new file for you.
