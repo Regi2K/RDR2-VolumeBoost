@@ -11,7 +11,7 @@
 #include <map>
 #include <mutex>
 
-static const float GAIN = 2.0f;   // 2.0 = 200%
+static const float GAIN = 0.0f;   // 2.0 = 200%
 
 struct Stream { DWORD channels = 0; BYTE* buffer = nullptr; };
 static std::mutex lock_;
