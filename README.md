@@ -1,14 +1,28 @@
 # RDR 2 Volume Boost
 
-ASI plugin that raises Red Dead Redemption 2 audio to 200%, with a soft limiter. **Untested.**
+**Is Red Dead Redemption 2 too quiet?** This small mod makes the game twice as strong in audio signal (200%), without touching the volume of your other apps.
 
-## Build
-GitHub Actions builds it on every push. Open **Actions**, pick the latest run and download the **VolumeBoost** artifact.
+- Boosts only RDR 2
+- Softens loud peaks to reduce harsh distortion
+- Lightweight, with no menus or settings
 
 ## Install
-Unzip and copy `VolumeBoost.asi` next to `RDR2.exe`. Requires an ASI loader (the one used by Script Hook RDR2 works).
+1. Download `VolumeBoost.asi` from the [latest release](../../releases/latest).
+2. Copy it into your RDR 2 folder, next to `RDR2.exe`.
+3. Start Story Mode.
 
-**Story Mode only.** Remove it before playing Red Dead Online.
+You need an ASI loader. If Script Hook RDR2 or Rampage Trainer already works for you, you have one.
 
-## Change the boost
-Edit `GAIN` in `rdr2_volume_boost.cpp` (2.0 = 200%) and commit.
+## Uninstall
+Delete `VolumeBoost.asi`.
+
+## Important
+- **Story Mode only.** Remove the mod before playing Red Dead Online, or you risk a ban.
+- **Protect your ears.** Turn your volume down the first time you use it.
+- This is an unofficial fan mod, not affiliated with Rockstar Games. Use it at your own risk.
+
+## Something wrong?
+Open an [issue](../../issues) and say what happened and which audio device you use.
+
+## For tinkerers
+To change the strength, edit `GAIN` in `rdr2_volume_boost.cpp` (`2.0f` = 200%). GitHub Actions builds the new file for you.
